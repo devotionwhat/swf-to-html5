@@ -1,6 +1,6 @@
 {
   "games": [],
-  "total_size": 2874764888,
+  "total_size": 2888870269,
   "categories": {
     "action": {
       "count": 59,
@@ -59,8 +59,8 @@
       "size": 13322263
     },
     "other": {
-      "count": 647,
-      "size": 1780211082
+      "count": 651,
+      "size": 1791327469
     },
     "puzzles": {
       "count": 8,
@@ -83,8 +83,8 @@
       "size": 13391570
     },
     "strategy": {
-      "count": 9,
-      "size": 19365770
+      "count": 10,
+      "size": 22354764
     }
   }
 }
