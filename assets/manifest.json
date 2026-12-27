@@ -1,90 +1,82 @@
 {
   "games": [],
-  "total_size": 2888870269,
+  "total_size": 2050539621,
   "categories": {
     "action": {
-      "count": 59,
-      "size": 211571975
+      "count": 47,
+      "size": 128652342
     },
     "adventure": {
-      "count": 28,
-      "size": 128532691
+      "count": 21,
+      "size": 48224896
     },
     "arcade": {
-      "count": 48,
-      "size": 53161140
+      "count": 46,
+      "size": 53076118
     },
     "board-game": {
-      "count": 6,
-      "size": 10830773
-    },
-    "card": {
-      "count": 1,
-      "size": 3961898
+      "count": 5,
+      "size": 10694600
     },
     "casino": {
       "count": 1,
       "size": 863210
     },
     "defense": {
-      "count": 16,
-      "size": 55738987
+      "count": 6,
+      "size": 5209343
     },
     "dress-up": {
       "count": 4,
       "size": 2030516
     },
     "driving": {
-      "count": 98,
-      "size": 230101236
+      "count": 91,
+      "size": 212313456
     },
     "education": {
-      "count": 13,
-      "size": 106640906
+      "count": 1,
+      "size": 651744
     },
     "fighting": {
       "count": 4,
       "size": 6511436
     },
-    "girls": {
-      "count": 0,
-      "size": 0
-    },
     "make-up": {
-      "count": 14,
-      "size": 15311541
+      "count": 13,
+      "size": 10770536
     },
     "matching": {
-      "count": 16,
-      "size": 13322263
+      "count": 13,
+      "size": 7243871
     },
     "other": {
-      "count": 651,
-      "size": 1791327469
+      "count": 539,
+      "size": 1323834335
     },
     "puzzles": {
-      "count": 8,
-      "size": 7486594
+      "count": 7,
+      "size": 7472133
     },
     "racing": {
       "count": 66,
       "size": 199532852
     },
     "rpg": {
-      "count": 2,
-      "size": 2690466
+      "count": 1,
+      "size": 1456868
     },
     "shooting": {
-      "count": 10,
-      "size": 13507982
+      "count": 8,
+      "size": 11408393
     },
     "sports": {
       "count": 14,
       "size": 13391570
     },
     "strategy": {
-      "count": 10,
-      "size": 22354764
+      "count": 8,
+      "size": 7201402
     }
   }
 }
